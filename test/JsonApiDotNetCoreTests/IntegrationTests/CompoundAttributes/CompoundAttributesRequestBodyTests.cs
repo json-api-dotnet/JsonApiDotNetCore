@@ -296,8 +296,7 @@ public sealed class CompoundAttributesRequestBodyTests
         responseDocument.Errors[0].Source!.Pointer.Should().Be("/data/attributes/content/creditLimits");
     }
 
-    [Theory(Skip =
-        "EF Core bug: cannot save a null element in a complex collection whose element type has collection properties. https://github.com/dotnet/efcore/issues/39780")]
+    [Theory(Skip = "EF Core bug in v10/11, fixed in v12: https://github.com/dotnet/efcore/issues/39780")]
     [InlineData(false)]
     [InlineData(true)]
     public async Task Can_send_null_element_in_compound_collection_of_reference_type(bool isPatch)

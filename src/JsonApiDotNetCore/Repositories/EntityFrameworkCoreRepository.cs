@@ -172,15 +172,6 @@ public class EntityFrameworkCoreRepository<TResource, TId> : IResourceRepository
     {
         IQueryable<TResource> source = _dbContext.Set<TResource>();
 
-        int? majorVersion = typeof(DbContext).Assembly.GetName().Version?.Major;
-
-        if (majorVersion == 11)
-        {
-            // Workaround for EF Core 11 bug at https://github.com/dotnet/efcore/issues/39670.
-            // Try removing this after the first EF Core 11 patch release and see what breaks.
-            return source;
-        }
-
         return GetTrackingBehavior() switch
         {
             QueryTrackingBehavior.NoTrackingWithIdentityResolution => source.AsNoTrackingWithIdentityResolution(),
@@ -192,6 +183,14 @@ public class EntityFrameworkCoreRepository<TResource, TId> : IResourceRepository
 
     protected virtual QueryTrackingBehavior? GetTrackingBehavior()
     {
+        int? majorVersion = typeof(DbContext).Assembly.GetName().Version?.Major;
+
+        if (majorVersion == 11)
+        {
+            // Workaround for various bugs in EF Core.
+            return _request.IsReadOnly ? QueryTrackingBehavior.NoTracking : null;
+        }
+
         // EF Core rejects the way we project sparse fieldsets when owned entities are involved, unless the query is explicitly
         // marked as non-tracked (see https://github.com/dotnet/EntityFramework.Docs/issues/2205#issuecomment-1542914439).
         return _request.IsReadOnly ? QueryTrackingBehavior.NoTrackingWithIdentityResolution : null;

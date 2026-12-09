@@ -150,8 +150,7 @@ public sealed class CompoundAttributesFetchTests
         contentObject.Should().ContainKey("name").WhoseValue.Should().NotBeNull();
     }
 
-    [Fact(Skip =
-        "EF Core bug: Cannot materialize a null element in a JSON complex collection (InvalidOperationException 'Invalid token type: Null'). https://github.com/dotnet/efcore/issues/39781")]
+    [Fact(Skip = "EF Core bug in v10/11, open PR for v12: https://github.com/dotnet/efcore/issues/39781")]
     public async Task Can_render_null_element_in_compound_collection()
     {
         // Arrange

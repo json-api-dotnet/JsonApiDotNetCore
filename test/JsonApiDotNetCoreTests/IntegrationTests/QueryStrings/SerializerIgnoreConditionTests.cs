@@ -181,8 +181,7 @@ public sealed class SerializerIgnoreConditionTests : IntegrationTestContext<Test
         }
     }
 
-    [Fact(Skip =
-        "EF Core bug: Null elements in a complex collection cannot be materialized ('Invalid token type: Null'). https://github.com/dotnet/efcore/issues/39781")]
+    [Fact(Skip = "EF Core bug in v10/11, open PR for v12: https://github.com/dotnet/efcore/issues/39781")]
     public async Task Keeps_null_elements_in_compound_collection()
     {
         // Arrange

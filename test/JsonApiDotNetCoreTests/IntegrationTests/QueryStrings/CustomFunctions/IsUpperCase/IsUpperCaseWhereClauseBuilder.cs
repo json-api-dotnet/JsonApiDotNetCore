@@ -33,7 +33,7 @@ internal sealed class IsUpperCaseWhereClauseBuilder : WhereClauseBuilder
 
         if (expression.Target is ScalarCollectionElementValueExpression)
         {
-            // Workaround for https://github.com/dotnet/efcore/issues/39351.
+            // Workaround for EF Core bug in v10/11, fixed in v12: https://github.com/dotnet/efcore/issues/39351
             MethodCallExpression compareCall = Expression.Call(CompareMethod, propertyAccess, toUpperMethodCall);
             return Expression.Equal(compareCall, ZeroConstantExpression);
         }

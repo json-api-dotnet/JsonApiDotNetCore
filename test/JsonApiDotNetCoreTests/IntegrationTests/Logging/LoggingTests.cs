@@ -431,36 +431,14 @@ public sealed class LoggingTests : IClassFixture<IntegrationTestContext<Testable
             message.LogLevel == LogLevel.Debug && message.Text.StartsWith("Expression tree:", StringComparison.Ordinal)).Subject;
 
 #if NET11_0
-        // Workaround for EF Core 11 bug at https://github.com/dotnet/efcore/issues/39670.
-        expressionMessage.Text.Should().Be("""
-            Expression tree: [Microsoft.EntityFrameworkCore.Query.EntityQueryRootExpression]
-                .Include("Fruits")
-                .Where(fruitBowl => fruitBowl.Id == value)
-                .Select(
-                    fruitBowl => new FruitBowl
-                    {
-                        Id = fruitBowl.Id,
-                        Fruits = fruitBowl.Fruits
-                            .Where(fruit => fruit.WeightInKilograms > value)
-                            .OrderByDescending(fruit => fruit.Id)
-                            .Take(value)
-                            .Select(
-                                fruit => (fruit.GetType() == value)
-                                    ? (Fruit)new Peach
-                                    {
-                                        Id = fruit.Id,
-                                        WeightInKilograms = fruit.WeightInKilograms,
-                                        DiameterInCentimeters = ((Peach)fruit).DiameterInCentimeters,
-                                        Id = fruit.Id
-                                    }
-                                    : fruit)
-                            .ToHashSet()
-                    })
-            """);
+        const string trackingCall = "AsNoTracking()";
 #else
-        expressionMessage.Text.Should().Be("""
+        const string trackingCall = "AsNoTrackingWithIdentityResolution()";
+#endif
+
+        expressionMessage.Text.Should().Be($$"""
             Expression tree: [Microsoft.EntityFrameworkCore.Query.EntityQueryRootExpression]
-                .AsNoTrackingWithIdentityResolution()
+                .{{trackingCall}}
                 .Include("Fruits")
                 .Where(fruitBowl => fruitBowl.Id == value)
                 .Select(
@@ -484,6 +462,5 @@ public sealed class LoggingTests : IClassFixture<IntegrationTestContext<Testable
                             .ToHashSet()
                     })
             """);
-#endif
     }
 }
