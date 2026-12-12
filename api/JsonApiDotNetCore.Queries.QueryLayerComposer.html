@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -92,7 +98,8 @@
 
 
   <h1 id="JsonApiDotNetCore_Queries_QueryLayerComposer" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer" class="text-break">
-Class QueryLayerComposer  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L14"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class QueryLayerComposer</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L14"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -163,11 +170,11 @@ public class QueryLayerComposer : IQueryLayerComposer</code></pre>
 </h2>
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer__ctor_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.#ctor*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer__ctor_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.#ctor*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer__ctor_System_Collections_Generic_IEnumerable_JsonApiDotNetCore_Queries_IQueryConstraintProvider__JsonApiDotNetCore_Resources_IResourceDefinitionAccessor_JsonApiDotNetCore_Configuration_IJsonApiOptions_JsonApiDotNetCore_Queries_IPaginationContext_JsonApiDotNetCore_Resources_ITargetedFields_JsonApiDotNetCore_Queries_IIncludeContext_JsonApiDotNetCore_Queries_ISparseFieldSetEvaluator_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.#ctor(System.Collections.Generic.IEnumerable{JsonApiDotNetCore.Queries.IQueryConstraintProvider},JsonApiDotNetCore.Resources.IResourceDefinitionAccessor,JsonApiDotNetCore.Configuration.IJsonApiOptions,JsonApiDotNetCore.Queries.IPaginationContext,JsonApiDotNetCore.Resources.ITargetedFields,JsonApiDotNetCore.Queries.IIncludeContext,JsonApiDotNetCore.Queries.ISparseFieldSetEvaluator)">
-  QueryLayerComposer(IEnumerable&lt;IQueryConstraintProvider&gt;, IResourceDefinitionAccessor, IJsonApiOptions, IPaginationContext, ITargetedFields, IIncludeContext, ISparseFieldSetEvaluator)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L25"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">QueryLayerComposer(IEnumerable&lt;IQueryConstraintProvider&gt;, IResourceDefinitionAccessor, IJsonApiOptions, IPaginationContext, ITargetedFields, IIncludeContext, ISparseFieldSetEvaluator)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L25"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -210,11 +217,11 @@ public class QueryLayerComposer : IQueryLayerComposer</code></pre>
 </h2>
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetById_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetById*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetById_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetById*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetById__1___0_JsonApiDotNetCore_Configuration_ResourceType_JsonApiDotNetCore_Queries_TopFieldSelection_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetById``1(``0,JsonApiDotNetCore.Configuration.ResourceType,JsonApiDotNetCore.Queries.TopFieldSelection)">
-  ComposeForGetById&lt;TId&gt;(TId, ResourceType, TopFieldSelection)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L296"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeForGetById&lt;TId&gt;(TId, ResourceType, TopFieldSelection)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L296"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Collects constraints and builds a <a class="xref" href="JsonApiDotNetCore.Queries.QueryLayer.html">QueryLayer</a> out of them, used to retrieve one resource.</p>
@@ -256,11 +263,11 @@ public class QueryLayerComposer : IQueryLayerComposer</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetRelationshipRightIds_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetRelationshipRightIds*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetRelationshipRightIds_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetRelationshipRightIds*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetRelationshipRightIds_JsonApiDotNetCore_Resources_Annotations_RelationshipAttribute_System_Collections_Generic_ICollection_JsonApiDotNetCore_Resources_IIdentifiable__" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetRelationshipRightIds(JsonApiDotNetCore.Resources.Annotations.RelationshipAttribute,System.Collections.Generic.ICollection{JsonApiDotNetCore.Resources.IIdentifiable})">
-  ComposeForGetRelationshipRightIds(RelationshipAttribute, ICollection&lt;IIdentifiable&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L480"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeForGetRelationshipRightIds(RelationshipAttribute, ICollection&lt;IIdentifiable&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L480"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Builds a query for the specified relationship with a filter to match on its right resource IDs.</p>
@@ -295,11 +302,11 @@ public class QueryLayerComposer : IQueryLayerComposer</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetTargetedSecondaryResourceIds_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetTargetedSecondaryResourceIds*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetTargetedSecondaryResourceIds_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetTargetedSecondaryResourceIds*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForGetTargetedSecondaryResourceIds_JsonApiDotNetCore_Resources_IIdentifiable_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForGetTargetedSecondaryResourceIds(JsonApiDotNetCore.Resources.IIdentifiable)">
-  ComposeForGetTargetedSecondaryResourceIds(IIdentifiable)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L462"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeForGetTargetedSecondaryResourceIds(IIdentifiable)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L462"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Builds a query for each targeted relationship with a filter to match on its right resource IDs.</p>
@@ -332,11 +339,11 @@ public class QueryLayerComposer : IQueryLayerComposer</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForHasMany_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForHasMany*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForHasMany_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForHasMany*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForHasMany__1_JsonApiDotNetCore_Resources_Annotations_HasManyAttribute___0_System_Collections_Generic_ICollection_JsonApiDotNetCore_Resources_IIdentifiable__" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForHasMany``1(JsonApiDotNetCore.Resources.Annotations.HasManyAttribute,``0,System.Collections.Generic.ICollection{JsonApiDotNetCore.Resources.IIdentifiable})">
-  ComposeForHasMany&lt;TId&gt;(HasManyAttribute, TId, ICollection&lt;IIdentifiable&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L498"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeForHasMany&lt;TId&gt;(HasManyAttribute, TId, ICollection&lt;IIdentifiable&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L498"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Builds a query for a to-many relationship with a filter to match on its left and right resource IDs.</p>
@@ -378,11 +385,11 @@ public class QueryLayerComposer : IQueryLayerComposer</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForUpdate_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForUpdate*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForUpdate_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForUpdate*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeForUpdate__1___0_JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeForUpdate``1(``0,JsonApiDotNetCore.Configuration.ResourceType)">
-  ComposeForUpdate&lt;TId&gt;(TId, ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L444"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeForUpdate&lt;TId&gt;(TId, ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L444"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Builds a query that retrieves the primary resource, including all of its attributes and all targeted relationships, during a create/update/delete
@@ -423,11 +430,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeFromConstraints_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeFromConstraints*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeFromConstraints_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeFromConstraints*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeFromConstraints_JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeFromConstraints(JsonApiDotNetCore.Configuration.ResourceType)">
-  ComposeFromConstraints(ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L108"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeFromConstraints(ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L108"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Collects constraints and builds a <a class="xref" href="JsonApiDotNetCore.Queries.QueryLayer.html">QueryLayer</a> out of them, used to retrieve the actual resources.</p>
@@ -460,11 +467,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeSecondaryFilter_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeSecondaryFilter*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeSecondaryFilter_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeSecondaryFilter*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeSecondaryFilter__1___0_JsonApiDotNetCore_Resources_Annotations_HasManyAttribute_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeSecondaryFilter``1(``0,JsonApiDotNetCore.Resources.Annotations.HasManyAttribute)">
-  ComposeSecondaryFilter&lt;TId&gt;(TId, HasManyAttribute)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L47"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeSecondaryFilter&lt;TId&gt;(TId, HasManyAttribute)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L47"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Builds a filter from constraints, used to determine total resource count on a secondary collection endpoint.</p>
@@ -504,11 +511,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeSecondaryLayerForRelationship_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeSecondaryLayerForRelationship*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeSecondaryLayerForRelationship_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeSecondaryLayerForRelationship*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_ComposeSecondaryLayerForRelationship_JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.ComposeSecondaryLayerForRelationship(JsonApiDotNetCore.Configuration.ResourceType)">
-  ComposeSecondaryLayerForRelationship(ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L326"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ComposeSecondaryLayerForRelationship(ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L326"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Collects constraints and builds the secondary layer for a relationship endpoint.</p>
@@ -541,11 +548,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetFilter_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetFilter*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetFilter_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetFilter*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetFilter_System_Collections_Generic_IReadOnlyCollection_JsonApiDotNetCore_Queries_Expressions_QueryExpression__JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetFilter(System.Collections.Generic.IReadOnlyCollection{JsonApiDotNetCore.Queries.Expressions.QueryExpression},JsonApiDotNetCore.Configuration.ResourceType)">
-  GetFilter(IReadOnlyCollection&lt;QueryExpression&gt;, ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L541"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetFilter(IReadOnlyCollection&lt;QueryExpression&gt;, ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L541"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -579,11 +586,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetIncludeElements_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetIncludeElements*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetIncludeElements_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetIncludeElements*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetIncludeElements_System_Collections_Immutable_IImmutableSet_JsonApiDotNetCore_Queries_Expressions_IncludeElementExpression__JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetIncludeElements(System.Collections.Immutable.IImmutableSet{JsonApiDotNetCore.Queries.Expressions.IncludeElementExpression},JsonApiDotNetCore.Configuration.ResourceType)">
-  GetIncludeElements(IImmutableSet&lt;IncludeElementExpression&gt;, ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L527"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetIncludeElements(IImmutableSet&lt;IncludeElementExpression&gt;, ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L527"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -617,11 +624,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetPagination_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetPagination*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetPagination_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetPagination*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetPagination_System_Collections_Generic_IReadOnlyCollection_JsonApiDotNetCore_Queries_Expressions_QueryExpression__JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetPagination(System.Collections.Generic.IReadOnlyCollection{JsonApiDotNetCore.Queries.Expressions.QueryExpression},JsonApiDotNetCore.Configuration.ResourceType)">
-  GetPagination(IReadOnlyCollection&lt;QueryExpression&gt;, ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L569"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetPagination(IReadOnlyCollection&lt;QueryExpression&gt;, ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L569"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -655,11 +662,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetSelectionForSparseAttributeSet_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetSelectionForSparseAttributeSet*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetSelectionForSparseAttributeSet_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetSelectionForSparseAttributeSet*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetSelectionForSparseAttributeSet_JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetSelectionForSparseAttributeSet(JsonApiDotNetCore.Configuration.ResourceType)">
-  GetSelectionForSparseAttributeSet(ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L583"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetSelectionForSparseAttributeSet(ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L583"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -691,11 +698,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetSort_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetSort*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetSort_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetSort*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_GetSort_System_Collections_Generic_IReadOnlyCollection_JsonApiDotNetCore_Queries_Expressions_QueryExpression__JsonApiDotNetCore_Configuration_ResourceType_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.GetSort(System.Collections.Generic.IReadOnlyCollection{JsonApiDotNetCore.Queries.Expressions.QueryExpression},JsonApiDotNetCore.Configuration.ResourceType)">
-  GetSort(IReadOnlyCollection&lt;QueryExpression&gt;, ResourceType)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L552"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetSort(IReadOnlyCollection&lt;QueryExpression&gt;, ResourceType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L552"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -729,11 +736,11 @@ request.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_WrapLayerForSecondaryEndpoint_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.WrapLayerForSecondaryEndpoint*"></a>
+  <a id="JsonApiDotNetCore_Queries_QueryLayerComposer_WrapLayerForSecondaryEndpoint_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.WrapLayerForSecondaryEndpoint*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Queries_QueryLayerComposer_WrapLayerForSecondaryEndpoint__1_JsonApiDotNetCore_Queries_QueryLayer_JsonApiDotNetCore_Configuration_ResourceType___0_JsonApiDotNetCore_Resources_Annotations_RelationshipAttribute_" data-uid="JsonApiDotNetCore.Queries.QueryLayerComposer.WrapLayerForSecondaryEndpoint``1(JsonApiDotNetCore.Queries.QueryLayer,JsonApiDotNetCore.Configuration.ResourceType,``0,JsonApiDotNetCore.Resources.Annotations.RelationshipAttribute)">
-  WrapLayerForSecondaryEndpoint&lt;TId&gt;(QueryLayer, ResourceType, TId, RelationshipAttribute)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L358"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">WrapLayerForSecondaryEndpoint&lt;TId&gt;(QueryLayer, ResourceType, TId, RelationshipAttribute)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Queries/QueryLayerComposer.cs/#L358"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Wraps a layer for a secondary endpoint into a primary layer, rewriting top-level includes.</p>

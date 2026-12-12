@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -92,7 +98,8 @@
 
 
   <h1 id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions" class="text-break">
-Class ServiceCollectionExtensions  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L11"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class ServiceCollectionExtensions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L11"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -156,11 +163,11 @@ public static class ServiceCollectionExtensions</code></pre>
 </h2>
 
 
-  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddJsonApi_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddJsonApi*"></a>
+  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddJsonApi_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddJsonApi*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddJsonApi_Microsoft_Extensions_DependencyInjection_IServiceCollection_System_Action_JsonApiDotNetCore_Configuration_JsonApiOptions__System_Action_JsonApiDotNetCore_Configuration_ServiceDiscoveryFacade__System_Action_JsonApiDotNetCore_Configuration_ResourceGraphBuilder__Microsoft_Extensions_DependencyInjection_IMvcCoreBuilder_System_Collections_Generic_ICollection_System_Type__" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddJsonApi(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Action{JsonApiDotNetCore.Configuration.JsonApiOptions},System.Action{JsonApiDotNetCore.Configuration.ServiceDiscoveryFacade},System.Action{JsonApiDotNetCore.Configuration.ResourceGraphBuilder},Microsoft.Extensions.DependencyInjection.IMvcCoreBuilder,System.Collections.Generic.ICollection{System.Type})">
-  AddJsonApi(IServiceCollection, Action&lt;JsonApiOptions&gt;?, Action&lt;ServiceDiscoveryFacade&gt;?, Action&lt;ResourceGraphBuilder&gt;?, IMvcCoreBuilder?, ICollection&lt;Type&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L29"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddJsonApi(IServiceCollection, Action&lt;JsonApiOptions&gt;?, Action&lt;ServiceDiscoveryFacade&gt;?, Action&lt;ResourceGraphBuilder&gt;?, IMvcCoreBuilder?, ICollection&lt;Type&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L29"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Configures JsonApiDotNetCore by registering resources manually.</p>
@@ -203,11 +210,11 @@ public static class ServiceCollectionExtensions</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddJsonApi_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddJsonApi*"></a>
+  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddJsonApi_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddJsonApi*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddJsonApi__1_Microsoft_Extensions_DependencyInjection_IServiceCollection_System_Action_JsonApiDotNetCore_Configuration_JsonApiOptions__System_Action_JsonApiDotNetCore_Configuration_ServiceDiscoveryFacade__System_Action_JsonApiDotNetCore_Configuration_ResourceGraphBuilder__Microsoft_Extensions_DependencyInjection_IMvcCoreBuilder_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddJsonApi``1(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Action{JsonApiDotNetCore.Configuration.JsonApiOptions},System.Action{JsonApiDotNetCore.Configuration.ServiceDiscoveryFacade},System.Action{JsonApiDotNetCore.Configuration.ResourceGraphBuilder},Microsoft.Extensions.DependencyInjection.IMvcCoreBuilder)">
-  AddJsonApi&lt;TDbContext&gt;(IServiceCollection, Action&lt;JsonApiOptions&gt;?, Action&lt;ServiceDiscoveryFacade&gt;?, Action&lt;ResourceGraphBuilder&gt;?, IMvcCoreBuilder?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L19"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddJsonApi&lt;TDbContext&gt;(IServiceCollection, Action&lt;JsonApiOptions&gt;?, Action&lt;ServiceDiscoveryFacade&gt;?, Action&lt;ResourceGraphBuilder&gt;?, IMvcCoreBuilder?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L19"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Configures JsonApiDotNetCore by registering resources from an Entity Framework Core model.</p>
@@ -253,11 +260,11 @@ public static class ServiceCollectionExtensions</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceDefinition_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceDefinition*"></a>
+  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceDefinition_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceDefinition*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceDefinition__1_Microsoft_Extensions_DependencyInjection_IServiceCollection_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceDefinition``1(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
-  AddResourceDefinition&lt;TResourceDefinition&gt;(IServiceCollection)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L84"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddResourceDefinition&lt;TResourceDefinition&gt;(IServiceCollection)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L84"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds IoC container registrations for the various JsonApiDotNetCore resource definition interfaces, such as
@@ -296,11 +303,11 @@ public static class ServiceCollectionExtensions</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceRepository_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceRepository*"></a>
+  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceRepository_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceRepository*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceRepository__1_Microsoft_Extensions_DependencyInjection_IServiceCollection_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceRepository``1(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
-  AddResourceRepository&lt;TRepository&gt;(IServiceCollection)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L71"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddResourceRepository&lt;TRepository&gt;(IServiceCollection)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L71"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds IoC container registrations for the various JsonApiDotNetCore resource repository interfaces, such as
@@ -339,11 +346,11 @@ public static class ServiceCollectionExtensions</code></pre>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceService_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceService*"></a>
+  <a id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceService_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceService*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_ServiceCollectionExtensions_AddResourceService__1_Microsoft_Extensions_DependencyInjection_IServiceCollection_" data-uid="JsonApiDotNetCore.Configuration.ServiceCollectionExtensions.AddResourceService``1(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
-  AddResourceService&lt;TService&gt;(IServiceCollection)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L58"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AddResourceService&lt;TService&gt;(IServiceCollection)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/ServiceCollectionExtensions.cs/#L58"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds IoC container registrations for the various JsonApiDotNetCore resource service interfaces, such as <a class="xref" href="JsonApiDotNetCore.Services.IGetAllService-2.html">IGetAllService&lt;TResource, TId&gt;</a>,

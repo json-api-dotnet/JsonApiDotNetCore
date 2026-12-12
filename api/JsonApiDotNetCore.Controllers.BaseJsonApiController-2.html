@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -92,7 +98,8 @@
 
 
   <h1 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2" class="text-break">
-Class BaseJsonApiController&lt;TResource, TId&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L23"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class BaseJsonApiController&lt;TResource, TId&gt;</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L23"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -704,11 +711,11 @@ Class BaseJsonApiController&lt;TResource, TId&gt;  <a class="header-action link-
 </h2>
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_JsonApiDotNetCore_Configuration_IJsonApiOptions_JsonApiDotNetCore_Configuration_IResourceGraph_Microsoft_Extensions_Logging_ILoggerFactory_JsonApiDotNetCore_Services_IGetAllService__0__1__JsonApiDotNetCore_Services_IGetByIdService__0__1__JsonApiDotNetCore_Services_IGetSecondaryService__0__1__JsonApiDotNetCore_Services_IGetRelationshipService__0__1__JsonApiDotNetCore_Services_ICreateService__0__1__JsonApiDotNetCore_Services_IAddToRelationshipService__0__1__JsonApiDotNetCore_Services_IUpdateService__0__1__JsonApiDotNetCore_Services_ISetRelationshipService__0__1__JsonApiDotNetCore_Services_IDeleteService__0__1__JsonApiDotNetCore_Services_IRemoveFromRelationshipService__0__1__" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor(JsonApiDotNetCore.Configuration.IJsonApiOptions,JsonApiDotNetCore.Configuration.IResourceGraph,Microsoft.Extensions.Logging.ILoggerFactory,JsonApiDotNetCore.Services.IGetAllService{`0,`1},JsonApiDotNetCore.Services.IGetByIdService{`0,`1},JsonApiDotNetCore.Services.IGetSecondaryService{`0,`1},JsonApiDotNetCore.Services.IGetRelationshipService{`0,`1},JsonApiDotNetCore.Services.ICreateService{`0,`1},JsonApiDotNetCore.Services.IAddToRelationshipService{`0,`1},JsonApiDotNetCore.Services.IUpdateService{`0,`1},JsonApiDotNetCore.Services.ISetRelationshipService{`0,`1},JsonApiDotNetCore.Services.IDeleteService{`0,`1},JsonApiDotNetCore.Services.IRemoveFromRelationshipService{`0,`1})">
-  BaseJsonApiController(IJsonApiOptions, IResourceGraph, ILoggerFactory, IGetAllService&lt;TResource, TId&gt;?, IGetByIdService&lt;TResource, TId&gt;?, IGetSecondaryService&lt;TResource, TId&gt;?, IGetRelationshipService&lt;TResource, TId&gt;?, ICreateService&lt;TResource, TId&gt;?, IAddToRelationshipService&lt;TResource, TId&gt;?, IUpdateService&lt;TResource, TId&gt;?, ISetRelationshipService&lt;TResource, TId&gt;?, IDeleteService&lt;TResource, TId&gt;?, IRemoveFromRelationshipService&lt;TResource, TId&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L62"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BaseJsonApiController(IJsonApiOptions, IResourceGraph, ILoggerFactory, IGetAllService&lt;TResource, TId&gt;?, IGetByIdService&lt;TResource, TId&gt;?, IGetSecondaryService&lt;TResource, TId&gt;?, IGetRelationshipService&lt;TResource, TId&gt;?, ICreateService&lt;TResource, TId&gt;?, IAddToRelationshipService&lt;TResource, TId&gt;?, IUpdateService&lt;TResource, TId&gt;?, ISetRelationshipService&lt;TResource, TId&gt;?, IDeleteService&lt;TResource, TId&gt;?, IRemoveFromRelationshipService&lt;TResource, TId&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L62"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates an instance from separate services for the various individual read and write methods.</p>
@@ -760,11 +767,11 @@ Class BaseJsonApiController&lt;TResource, TId&gt;  <a class="header-action link-
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_JsonApiDotNetCore_Configuration_IJsonApiOptions_JsonApiDotNetCore_Configuration_IResourceGraph_Microsoft_Extensions_Logging_ILoggerFactory_JsonApiDotNetCore_Services_IResourceQueryService__0__1__JsonApiDotNetCore_Services_IResourceCommandService__0__1__" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor(JsonApiDotNetCore.Configuration.IJsonApiOptions,JsonApiDotNetCore.Configuration.IResourceGraph,Microsoft.Extensions.Logging.ILoggerFactory,JsonApiDotNetCore.Services.IResourceQueryService{`0,`1},JsonApiDotNetCore.Services.IResourceCommandService{`0,`1})">
-  BaseJsonApiController(IJsonApiOptions, IResourceGraph, ILoggerFactory, IResourceQueryService&lt;TResource, TId&gt;?, IResourceCommandService&lt;TResource, TId&gt;?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L52"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BaseJsonApiController(IJsonApiOptions, IResourceGraph, ILoggerFactory, IResourceQueryService&lt;TResource, TId&gt;?, IResourceCommandService&lt;TResource, TId&gt;?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L52"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates an instance from separate services for reading and writing.</p>
@@ -800,11 +807,11 @@ Class BaseJsonApiController&lt;TResource, TId&gt;  <a class="header-action link-
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2__ctor_JsonApiDotNetCore_Configuration_IJsonApiOptions_JsonApiDotNetCore_Configuration_IResourceGraph_Microsoft_Extensions_Logging_ILoggerFactory_JsonApiDotNetCore_Services_IResourceService__0__1__" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.#ctor(JsonApiDotNetCore.Configuration.IJsonApiOptions,JsonApiDotNetCore.Configuration.IResourceGraph,Microsoft.Extensions.Logging.ILoggerFactory,JsonApiDotNetCore.Services.IResourceService{`0,`1})">
-  BaseJsonApiController(IJsonApiOptions, IResourceGraph, ILoggerFactory, IResourceService&lt;TResource, TId&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L43"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">BaseJsonApiController(IJsonApiOptions, IResourceGraph, ILoggerFactory, IResourceService&lt;TResource, TId&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L43"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates an instance from a read/write service.</p>
@@ -842,11 +849,11 @@ Class BaseJsonApiController&lt;TResource, TId&gt;  <a class="header-action link-
 </h2>
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_DeleteAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.DeleteAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_DeleteAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.DeleteAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_DeleteAsync__1_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.DeleteAsync(`1,System.Threading.CancellationToken)">
-  DeleteAsync(TId, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L386"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DeleteAsync(TId, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L386"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deletes an existing resource.</p>
@@ -885,11 +892,11 @@ Example endpoint:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_DeleteRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.DeleteRelationshipAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_DeleteRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.DeleteRelationshipAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_DeleteRelationshipAsync__1_System_String_System_Collections_Generic_ISet_JsonApiDotNetCore_Resources_IIdentifiable__System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.DeleteRelationshipAsync(`1,System.String,System.Collections.Generic.ISet{JsonApiDotNetCore.Resources.IIdentifiable},System.Threading.CancellationToken)">
-  DeleteRelationshipAsync(TId, string, ISet&lt;IIdentifiable&gt;, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L425"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DeleteRelationshipAsync(TId, string, ISet&lt;IIdentifiable&gt;, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L425"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Removes resources from a to-many relationship.</p>
@@ -936,52 +943,11 @@ Example endpoint:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetAsync*"></a>
-
-  <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetAsync_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetAsync(System.Threading.CancellationToken)">
-  GetAsync(CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L96"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Gets a collection of primary resources.</p>
-<p>
-Example endpoint: 
-<pre><code class="lang-http">GET /articles HTTP/1.1</code></pre>
-
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public virtual Task&lt;IActionResult&gt; GetAsync(CancellationToken cancellationToken)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.mvc.iactionresult">IActionResult</a>&gt;</dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetAsync__1_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetAsync(`1,System.Threading.CancellationToken)">
-  GetAsync(TId, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L118"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetAsync(TId, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L118"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a single primary resource by ID.</p>
@@ -1020,11 +986,52 @@ Example endpoint:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetRelationshipAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetAsync*" data-overload></a>
+
+  <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetAsync_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetAsync(System.Threading.CancellationToken)">
+    <span dir="auto">GetAsync(CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L96"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a collection of primary resources.</p>
+<p>
+Example endpoint: 
+<pre><code class="lang-http">GET /articles HTTP/1.1</code></pre>
+
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual Task&lt;IActionResult&gt; GetAsync(CancellationToken cancellationToken)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.mvc.iactionresult">IActionResult</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetRelationshipAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetRelationshipAsync__1_System_String_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetRelationshipAsync(`1,System.String,System.Threading.CancellationToken)">
-  GetRelationshipAsync(TId, string, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L181"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetRelationshipAsync(TId, string, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L181"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a relationship value, which can be <code>null</code>, a single object or a collection.</p>
@@ -1066,11 +1073,11 @@ Example endpoints:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetSecondaryAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetSecondaryAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetSecondaryAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetSecondaryAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_GetSecondaryAsync__1_System_String_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.GetSecondaryAsync(`1,System.String,System.Threading.CancellationToken)">
-  GetSecondaryAsync(TId, string, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L148"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetSecondaryAsync(TId, string, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L148"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a secondary resource or collection of secondary resources.</p>
@@ -1112,11 +1119,11 @@ Example endpoints:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PatchAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PatchAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PatchAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PatchAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PatchAsync__1__0_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PatchAsync(`1,`0,System.Threading.CancellationToken)">
-  PatchAsync(TId, TResource, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L306"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PatchAsync(TId, TResource, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L306"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Updates the attributes and/or relationships of an existing resource. Only the values of sent attributes are replaced. And only the values of sent
@@ -1158,11 +1165,11 @@ Example endpoint:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PatchRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PatchRelationshipAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PatchRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PatchRelationshipAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PatchRelationshipAsync__1_System_String_System_Object_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PatchRelationshipAsync(`1,System.String,System.Object,System.Threading.CancellationToken)">
-  PatchRelationshipAsync(TId, string, object?, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L355"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PatchRelationshipAsync(TId, string, object?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L355"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Performs a complete replacement of a relationship on an existing resource.</p>
@@ -1210,11 +1217,11 @@ Example endpoints:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PostAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PostAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PostAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PostAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PostAsync__0_System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PostAsync(`0,System.Threading.CancellationToken)">
-  PostAsync(TResource, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L211"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PostAsync(TResource, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L211"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a new resource with attributes, relationships, or both.</p>
@@ -1253,11 +1260,11 @@ Example endpoint:
 
 
 
-  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PostRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PostRelationshipAsync*"></a>
+  <a id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PostRelationshipAsync_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PostRelationshipAsync*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Controllers_BaseJsonApiController_2_PostRelationshipAsync__1_System_String_System_Collections_Generic_ISet_JsonApiDotNetCore_Resources_IIdentifiable__System_Threading_CancellationToken_" data-uid="JsonApiDotNetCore.Controllers.BaseJsonApiController`2.PostRelationshipAsync(`1,System.String,System.Collections.Generic.ISet{JsonApiDotNetCore.Resources.IIdentifiable},System.Threading.CancellationToken)">
-  PostRelationshipAsync(TId, string, ISet&lt;IIdentifiable&gt;, CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L273"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PostRelationshipAsync(TId, string, ISet&lt;IIdentifiable&gt;, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Controllers/BaseJsonApiController.cs/#L273"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Adds resources to a to-many relationship.</p>

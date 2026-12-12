@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -92,7 +98,8 @@
 
 
   <h1 id="JsonApiDotNetCore_Configuration_IJsonApiOptions" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions" class="text-break">
-Interface IJsonApiOptions  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L14"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Interface IJsonApiOptions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L14"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -124,11 +131,11 @@ Interface IJsonApiOptions  <a class="header-action link-secondary" title="View s
 </h2>
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_AllowUnknownFieldsInRequestBody_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.AllowUnknownFieldsInRequestBody*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_AllowUnknownFieldsInRequestBody_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.AllowUnknownFieldsInRequestBody*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_AllowUnknownFieldsInRequestBody" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.AllowUnknownFieldsInRequestBody">
-  AllowUnknownFieldsInRequestBody
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L142"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AllowUnknownFieldsInRequestBody</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L142"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether to produce an error on unknown attribute and relationship keys in request bodies. <code>false</code> by default.</p>
@@ -156,11 +163,11 @@ Interface IJsonApiOptions  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_AllowUnknownQueryStringParameters_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.AllowUnknownQueryStringParameters*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_AllowUnknownQueryStringParameters_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.AllowUnknownQueryStringParameters*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_AllowUnknownQueryStringParameters" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.AllowUnknownQueryStringParameters">
-  AllowUnknownQueryStringParameters
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L137"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">AllowUnknownQueryStringParameters</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L137"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether to produce an error on unknown query string parameters. <code>false</code> by default.</p>
@@ -188,11 +195,11 @@ Interface IJsonApiOptions  <a class="header-action link-secondary" title="View s
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ClientIdGeneration_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ClientIdGeneration*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ClientIdGeneration_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ClientIdGeneration*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ClientIdGeneration" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ClientIdGeneration">
-  ClientIdGeneration
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L132"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ClientIdGeneration</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L132"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether clients are allowed or required to provide IDs when creating resources. <a class="xref" href="JsonApiDotNetCore.Configuration.ClientIdGenerationMode.html#JsonApiDotNetCore_Configuration_ClientIdGenerationMode_Forbidden">Forbidden</a> by default. This
@@ -221,11 +228,11 @@ setting can be overruled per resource type using <a class="xref" href="JsonApiDo
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultAttrCapabilities_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultAttrCapabilities*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultAttrCapabilities_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultAttrCapabilities*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultAttrCapabilities" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultAttrCapabilities">
-  DefaultAttrCapabilities
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L30"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DefaultAttrCapabilities</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L30"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Specifies the default set of allowed capabilities on JSON:API attributes. Defaults to <a class="xref" href="JsonApiDotNetCore.Resources.Annotations.AttrCapabilities.html#JsonApiDotNetCore_Resources_Annotations_AttrCapabilities_All">All</a>. This setting can be
@@ -254,11 +261,11 @@ overruled per attribute using <a class="xref" href="JsonApiDotNetCore.Resources.
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultHasManyCapabilities_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultHasManyCapabilities*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultHasManyCapabilities_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultHasManyCapabilities*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultHasManyCapabilities" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultHasManyCapabilities">
-  DefaultHasManyCapabilities
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L42"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DefaultHasManyCapabilities</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L42"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Specifies the default set of allowed capabilities on JSON:API to-many relationships. Defaults to <a class="xref" href="JsonApiDotNetCore.Resources.Annotations.HasManyCapabilities.html#JsonApiDotNetCore_Resources_Annotations_HasManyCapabilities_All">All</a>. This setting
@@ -287,11 +294,11 @@ can be overruled per relationship using <a class="xref" href="JsonApiDotNetCore.
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultHasOneCapabilities_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultHasOneCapabilities*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultHasOneCapabilities_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultHasOneCapabilities*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultHasOneCapabilities" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultHasOneCapabilities">
-  DefaultHasOneCapabilities
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L36"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DefaultHasOneCapabilities</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L36"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Specifies the default set of allowed capabilities on JSON:API to-one relationships. Defaults to <a class="xref" href="JsonApiDotNetCore.Resources.Annotations.HasOneCapabilities.html#JsonApiDotNetCore_Resources_Annotations_HasOneCapabilities_All">All</a>. This setting
@@ -320,11 +327,11 @@ can be overruled per relationship using <a class="xref" href="JsonApiDotNetCore.
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultPageSize_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultPageSize*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultPageSize_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultPageSize*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_DefaultPageSize" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.DefaultPageSize">
-  DefaultPageSize
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L111"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DefaultPageSize</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L111"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The page size (10 by default) that is used when not specified in query string. Set to <code>null</code> to not use pagination by default. This setting can
@@ -353,11 +360,11 @@ be overruled per relationship by setting <a class="xref" href="JsonApiDotNetCore
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_EnableLegacyFilterNotation_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.EnableLegacyFilterNotation*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_EnableLegacyFilterNotation_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.EnableLegacyFilterNotation*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_EnableLegacyFilterNotation" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.EnableLegacyFilterNotation">
-  EnableLegacyFilterNotation
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L147"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">EnableLegacyFilterNotation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L147"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Determines whether legacy filter notation in query strings (such as =eq:, =like:, and =in:) is enabled. <code>false</code> by default.</p>
@@ -385,11 +392,11 @@ be overruled per relationship by setting <a class="xref" href="JsonApiDotNetCore
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_Extensions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.Extensions*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_Extensions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.Extensions*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_Extensions" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.Extensions">
-  Extensions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L181"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Extensions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L181"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Lists the JSON:API extensions that are turned on. Empty by default, but if your project contains a controller that derives from
@@ -423,11 +430,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeExceptionStackTraceInErrors_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeExceptionStackTraceInErrors*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeExceptionStackTraceInErrors_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeExceptionStackTraceInErrors*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeExceptionStackTraceInErrors" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeExceptionStackTraceInErrors">
-  IncludeExceptionStackTraceInErrors
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L52"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IncludeExceptionStackTraceInErrors</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L52"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether to include <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception">Exception</a> stack traces in <a class="xref" href="JsonApiDotNetCore.Serialization.Objects.ErrorObject.html#JsonApiDotNetCore_Serialization_Objects_ErrorObject_Meta">Meta</a> responses. <code>false</code> by default.</p>
@@ -455,11 +462,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeJsonApiVersion_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeJsonApiVersion*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeJsonApiVersion_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeJsonApiVersion*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeJsonApiVersion" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeJsonApiVersion">
-  IncludeJsonApiVersion
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L47"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IncludeJsonApiVersion</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L47"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether to include a 'jsonapi' object in responses, which contains the highest JSON:API version supported. <code>false</code> by default.</p>
@@ -487,11 +494,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeRequestBodyInErrors_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeRequestBodyInErrors*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeRequestBodyInErrors_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeRequestBodyInErrors*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeRequestBodyInErrors" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeRequestBodyInErrors">
-  IncludeRequestBodyInErrors
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L57"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IncludeRequestBodyInErrors</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L57"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether to include the request body in <a class="xref" href="JsonApiDotNetCore.Serialization.Objects.Document.html#JsonApiDotNetCore_Serialization_Objects_Document_Meta">Meta</a> responses when it is invalid. <code>false</code> by default.</p>
@@ -519,11 +526,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeTotalResourceCount_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeTotalResourceCount*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeTotalResourceCount_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeTotalResourceCount*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_IncludeTotalResourceCount" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.IncludeTotalResourceCount">
-  IncludeTotalResourceCount
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L105"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IncludeTotalResourceCount</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L105"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether to include the total resource count in top-level meta objects. This requires an additional database query. <code>false</code> by default.</p>
@@ -551,11 +558,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumIncludeDepth_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumIncludeDepth*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumIncludeDepth_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumIncludeDepth*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumIncludeDepth" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumIncludeDepth">
-  MaximumIncludeDepth
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L159"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">MaximumIncludeDepth</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L159"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Controls how many levels deep includes are allowed to be nested. For example, MaximumIncludeDepth=1 would allow ?include=articles but not
@@ -584,11 +591,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumOperationsPerRequest_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumOperationsPerRequest*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumOperationsPerRequest_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumOperationsPerRequest*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumOperationsPerRequest" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumOperationsPerRequest">
-  MaximumOperationsPerRequest
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L164"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">MaximumOperationsPerRequest</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L164"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Limits the maximum number of operations allowed per atomic:operations request. Defaults to 10. Set to <code>null</code> for unlimited.</p>
@@ -616,11 +623,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumPageNumber_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumPageNumber*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumPageNumber_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumPageNumber*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumPageNumber" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumPageNumber">
-  MaximumPageNumber
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L121"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">MaximumPageNumber</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L121"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The maximum page number that can be used, or <code>null</code> for unconstrained (default).</p>
@@ -648,11 +655,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumPageSize_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumPageSize*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumPageSize_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumPageSize*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_MaximumPageSize" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.MaximumPageSize">
-  MaximumPageSize
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L116"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">MaximumPageSize</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L116"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The maximum page size that can be used, or <code>null</code> for unconstrained (default).</p>
@@ -680,11 +687,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_Namespace_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.Namespace*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_Namespace_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.Namespace*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_Namespace" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.Namespace">
-  Namespace
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L24"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Namespace</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L24"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The URL prefix to use for exposed endpoints.</p>
@@ -715,11 +722,11 @@ extensions when implementing extension-specific logic.</p>
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_RelationshipLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.RelationshipLinks*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_RelationshipLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.RelationshipLinks*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_RelationshipLinks" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.RelationshipLinks">
-  RelationshipLinks
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L100"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">RelationshipLinks</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L100"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Configures which links to write in the <a class="xref" href="JsonApiDotNetCore.Serialization.Objects.RelationshipLinks.html">RelationshipLinks</a> object. Defaults to <a class="xref" href="JsonApiDotNetCore.Resources.Annotations.LinkTypes.html#JsonApiDotNetCore_Resources_Annotations_LinkTypes_All">All</a>. This
@@ -749,11 +756,11 @@ resource. This can be further overruled per relationship by setting <a class="xr
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ResourceLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ResourceLinks*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ResourceLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ResourceLinks*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ResourceLinks" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ResourceLinks">
-  ResourceLinks
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L93"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ResourceLinks</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L93"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Configures which links to write in the <a class="xref" href="JsonApiDotNetCore.Serialization.Objects.ResourceLinks.html">ResourceLinks</a> object. Defaults to <a class="xref" href="JsonApiDotNetCore.Resources.Annotations.LinkTypes.html#JsonApiDotNetCore_Resources_Annotations_LinkTypes_All">All</a>. This
@@ -782,11 +789,11 @@ setting can be overruled per resource type by adding <a class="xref" href="JsonA
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerOptions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerOptions*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerOptions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerOptions*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerOptions" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerOptions">
-  SerializerOptions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L193"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SerializerOptions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L193"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Enables customizing the settings that are used by the <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonserializer">JsonSerializer</a>.</p>
@@ -819,11 +826,11 @@ options.SerializerOptions.DictionaryKeyPolicy = JsonNamingPolicy.CamelCase;</cod
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerReadOptions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerReadOptions*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerReadOptions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerReadOptions*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerReadOptions" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerReadOptions">
-  SerializerReadOptions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L198"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SerializerReadOptions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L198"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the settings used for deserializing request bodies. This value is based on <a class="xref" href="JsonApiDotNetCore.Configuration.IJsonApiOptions.html#JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerOptions">SerializerOptions</a> and is intended for internal use.</p>
@@ -851,11 +858,11 @@ options.SerializerOptions.DictionaryKeyPolicy = JsonNamingPolicy.CamelCase;</cod
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerWriteOptions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerWriteOptions*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerWriteOptions_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerWriteOptions*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerWriteOptions" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.SerializerWriteOptions">
-  SerializerWriteOptions
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L203"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SerializerWriteOptions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L203"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the settings used for serializing response bodies. This value is based on <a class="xref" href="JsonApiDotNetCore.Configuration.IJsonApiOptions.html#JsonApiDotNetCore_Configuration_IJsonApiOptions_SerializerOptions">SerializerOptions</a> and is intended for internal use.</p>
@@ -883,11 +890,11 @@ options.SerializerOptions.DictionaryKeyPolicy = JsonNamingPolicy.CamelCase;</cod
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ThrowForProblematicEntityMappings_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ThrowForProblematicEntityMappings*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ThrowForProblematicEntityMappings_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ThrowForProblematicEntityMappings*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ThrowForProblematicEntityMappings" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ThrowForProblematicEntityMappings">
-  ThrowForProblematicEntityMappings
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L153"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ThrowForProblematicEntityMappings</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L153"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Determines whether an <a class="xref" href="JsonApiDotNetCore.Errors.InvalidConfigurationException.html">InvalidConfigurationException</a> is thrown at startup when problematic Entity Framework Core mappings are detected.
@@ -916,11 +923,11 @@ Set to <code>false</code> to logs warnings instead. <code>true</code> by default
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_TopLevelLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.TopLevelLinks*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_TopLevelLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.TopLevelLinks*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_TopLevelLinks" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.TopLevelLinks">
-  TopLevelLinks
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L87"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TopLevelLinks</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L87"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Configures which links to write in the <a class="xref" href="JsonApiDotNetCore.Serialization.Objects.TopLevelLinks.html">TopLevelLinks</a> object. Defaults to <a class="xref" href="JsonApiDotNetCore.Resources.Annotations.LinkTypes.html#JsonApiDotNetCore_Resources_Annotations_LinkTypes_All">All</a>. This
@@ -949,11 +956,11 @@ setting can be overruled per resource type by adding <a class="xref" href="JsonA
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_TransactionIsolationLevel_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.TransactionIsolationLevel*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_TransactionIsolationLevel_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.TransactionIsolationLevel*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_TransactionIsolationLevel" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.TransactionIsolationLevel">
-  TransactionIsolationLevel
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L170"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TransactionIsolationLevel</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L170"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Enables overriding the default isolation level for database transactions to balance between consistency and performance. Defaults to <code>null</code>,
@@ -982,11 +989,11 @@ which leaves this up to Entity Framework Core to choose (and then it varies per 
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_UseRelativeLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.UseRelativeLinks*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_UseRelativeLinks_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.UseRelativeLinks*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_UseRelativeLinks" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.UseRelativeLinks">
-  UseRelativeLinks
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L81"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UseRelativeLinks</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L81"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether to use relative links for all resources. <code>false</code> by default.</p>
@@ -1029,11 +1036,11 @@ which leaves this up to Entity Framework Core to choose (and then it varies per 
 
 
 
-  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ValidateModelState_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ValidateModelState*"></a>
+  <a id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ValidateModelState_" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ValidateModelState*" data-overload></a>
 
   <h3 id="JsonApiDotNetCore_Configuration_IJsonApiOptions_ValidateModelState" data-uid="JsonApiDotNetCore.Configuration.IJsonApiOptions.ValidateModelState">
-  ValidateModelState
-  <a class="header-action link-secondary" title="View source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L126"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ValidateModelState</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/json-api-dotnet/JsonApiDotNetCore/blob/master/src/JsonApiDotNetCore/Configuration/IJsonApiOptions.cs/#L126"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether ASP.NET ModelState validation is enabled. <code>true</code> by default.</p>
