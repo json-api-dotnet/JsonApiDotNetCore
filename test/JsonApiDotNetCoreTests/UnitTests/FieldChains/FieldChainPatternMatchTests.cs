@@ -19,6 +19,11 @@ public sealed class FieldChainPatternMatchTests : IDisposable
     private const string O = "parent";
     private const string M = "children";
 
+    private static readonly LoggerFilterOptions TraceLoggerFilterOptions = new()
+    {
+        MinLevel = LogLevel.Trace
+    };
+
     private readonly LoggerFactory _loggerFactory;
     private readonly ResourceType _resourceType;
 
@@ -26,11 +31,13 @@ public sealed class FieldChainPatternMatchTests : IDisposable
     {
 #pragma warning disable CA2000 // Dispose objects before losing scope
         // Justification: LoggerFactory.AddProvider takes ownership (passing the provider as a constructor parameter does not).
-        var loggerProvider = new XUnitLoggerProvider(null, LogOutputFields.Message);
+        var xUnitLoggerProvider = new XUnitLoggerProvider(null, LogOutputFields.Message);
+        var capturingLoggerProvider = new CapturingLoggerProvider();
 #pragma warning restore CA2000 // Dispose objects before losing scope
 
-        _loggerFactory = new LoggerFactory();
-        _loggerFactory.AddProvider(loggerProvider);
+        _loggerFactory = new LoggerFactory([], TraceLoggerFilterOptions);
+        _loggerFactory.AddProvider(xUnitLoggerProvider);
+        _loggerFactory.AddProvider(capturingLoggerProvider);
 
         var options = new JsonApiOptions();
         IResourceGraph resourceGraph = new ResourceGraphBuilder(options, NullLoggerFactory.Instance).Add<Resource, long>().Build();

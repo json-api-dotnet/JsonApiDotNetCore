@@ -76,10 +76,7 @@ internal sealed class ResourceObjectTreeNode : IEquatable<ResourceObjectTreeNode
         ArgumentNullException.ThrowIfNull(relationship);
         ArgumentNullException.ThrowIfNull(rightNode);
 
-        if (_childrenByRelationship == null)
-        {
-            throw new InvalidOperationException("Call EnsureHasRelationship() first.");
-        }
+        ConsistencyGuard.ThrowIf(_childrenByRelationship == null, $"Call {nameof(EnsureHasRelationship)} first.");
 
         HashSet<ResourceObjectTreeNode> rightNodes = _childrenByRelationship[relationship];
         rightNodes.Add(rightNode);
