@@ -1,4 +1,3 @@
-using System.Diagnostics;
 using System.Text.Json;
 using DapperExample;
 using DapperExample.Data;
@@ -81,12 +80,7 @@ public sealed class DapperTestContext : IntegrationTest, IAsyncLifetime
 
             builder.UseSetting("Logging:LogLevel:DapperExample", "Debug");
 
-            builder.ConfigureLogging(loggingBuilder =>
-            {
-                loggingBuilder.Services.AddSingleton<ILoggerProvider>(_ => new XUnitLoggerProvider("DapperExample."));
-                ClearLoggingProvidersInReleaseBuild(loggingBuilder);
-            });
-
+            builder.ConfigureLogging(loggingBuilder => loggingBuilder.Services.AddSingleton<ILoggerProvider>(_ => new XUnitLoggerProvider("DapperExample.")));
             builder.UseDefaultServiceProvider(ConfigureServiceProvider);
 
             builder.ConfigureServices(services =>
@@ -95,12 +89,6 @@ public sealed class DapperTestContext : IntegrationTest, IAsyncLifetime
                 services.Replace(ServiceDescriptor.Singleton<SqlCaptureStore, SqlCaptureStore>());
             });
         });
-    }
-
-    [Conditional("RELEASE")]
-    private static void ClearLoggingProvidersInReleaseBuild(ILoggingBuilder loggingBuilder)
-    {
-        loggingBuilder.ClearProviders();
     }
 
     public async Task ClearAllTablesAsync(DbContext dbContext)

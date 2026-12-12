@@ -2,15 +2,16 @@ using System.Net;
 using System.Text.Json;
 using JsonApiDotNetCore.Configuration;
 using JsonApiDotNetCore.Serialization.Objects;
+using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using NoEntityFrameworkExample.Models;
 using TestBuildingBlocks;
 
 namespace NoEntityFrameworkTests;
 
-public sealed class TodoItemTests(NoLoggingWebApplicationFactory<TodoItem> factory) : IntegrationTest, IClassFixture<NoLoggingWebApplicationFactory<TodoItem>>
+public sealed class TodoItemTests(WebApplicationFactory<TodoItem> factory) : IntegrationTest, IClassFixture<WebApplicationFactory<TodoItem>>
 {
-    private readonly NoLoggingWebApplicationFactory<TodoItem> _factory = factory;
+    private readonly WebApplicationFactory<TodoItem> _factory = factory;
 
     protected override JsonSerializerOptions SerializerOptions
     {

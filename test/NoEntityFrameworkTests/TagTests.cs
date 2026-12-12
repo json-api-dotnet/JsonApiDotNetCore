@@ -2,15 +2,16 @@ using System.Net;
 using System.Text.Json;
 using JsonApiDotNetCore.Configuration;
 using JsonApiDotNetCore.Serialization.Objects;
+using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using NoEntityFrameworkExample.Models;
 using TestBuildingBlocks;
 
 namespace NoEntityFrameworkTests;
 
-public sealed class TagTests(NoLoggingWebApplicationFactory<Tag> factory) : IntegrationTest, IClassFixture<NoLoggingWebApplicationFactory<Tag>>
+public sealed class TagTests(WebApplicationFactory<Tag> factory) : IntegrationTest, IClassFixture<WebApplicationFactory<Tag>>
 {
-    private readonly NoLoggingWebApplicationFactory<Tag> _factory = factory;
+    private readonly WebApplicationFactory<Tag> _factory = factory;
 
     protected override JsonSerializerOptions SerializerOptions
     {

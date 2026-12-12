@@ -111,14 +111,7 @@ public class IntegrationTestContext<TStartup, TDbContext> : IntegrationTest, IAs
             SetDbContextDebugOptions(options);
         });
 
-        if (_configureLogging == null)
-        {
-            ClearLoggingProvidersInReleaseBuild(builder.Logging);
-        }
-        else
-        {
-            _configureLogging.Invoke(builder.Logging);
-        }
+        _configureLogging?.Invoke(builder.Logging);
 
         builder.Host.UseDefaultServiceProvider(ConfigureServiceProvider);
         builder.WebHost.UseTestServer();
@@ -139,12 +132,6 @@ public class IntegrationTestContext<TStartup, TDbContext> : IntegrationTest, IAs
         options.EnableDetailedErrors();
         options.EnableSensitiveDataLogging();
         options.ConfigureWarnings(static builder => builder.Ignore(CoreEventId.SensitiveDataLoggingEnabledWarning));
-    }
-
-    [Conditional("RELEASE")]
-    private static void ClearLoggingProvidersInReleaseBuild(ILoggingBuilder loggingBuilder)
-    {
-        loggingBuilder.ClearProviders();
     }
 
     public void ConfigureDbContextOptions(Action<NpgsqlDbContextOptionsBuilder> configureDbContextOptions)
