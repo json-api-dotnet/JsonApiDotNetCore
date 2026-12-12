@@ -2,15 +2,16 @@ using System.Net;
 using System.Text.Json;
 using JsonApiDotNetCore.Configuration;
 using JsonApiDotNetCore.Serialization.Objects;
+using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
 using MultiDbContextExample.Models;
 using TestBuildingBlocks;
 
 namespace MultiDbContextTests;
 
-public sealed class ResourceTests(NoLoggingWebApplicationFactory<ResourceA> factory) : IntegrationTest, IClassFixture<NoLoggingWebApplicationFactory<ResourceA>>
+public sealed class ResourceTests(WebApplicationFactory<ResourceA> factory) : IntegrationTest, IClassFixture<WebApplicationFactory<ResourceA>>
 {
-    private readonly NoLoggingWebApplicationFactory<ResourceA> _factory = factory;
+    private readonly WebApplicationFactory<ResourceA> _factory = factory;
 
     protected override JsonSerializerOptions SerializerOptions
     {

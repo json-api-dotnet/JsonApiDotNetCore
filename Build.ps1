@@ -10,5 +10,5 @@ Remove-Item -Recurse -Force artifacts -ErrorAction SilentlyContinue
 dotnet tool restore
 dotnet build --configuration Release
 dotnet test --no-build --configuration Release --coverlet --results-directory artifacts/test-results
-dotnet reportgenerator "-reports:artifacts/test-results/*cobertura*.xml" "-targetdir:artifacts/coverage"
+dotnet reportgenerator "-reports:artifacts/test-results/*opencover*.xml" "-targetdir:artifacts/coverage"
 dotnet pack --no-build --configuration Release --output artifacts/packages

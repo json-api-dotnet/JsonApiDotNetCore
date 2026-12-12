@@ -6,9 +6,9 @@
   },
   "platformOptions": {
     "Coverlet": {
-      "excludeByFile": "**/test/**,**/*.g.cs",
-      "excludeByAttribute": "ObsoleteAttribute,GeneratedCodeAttribute,ExcludeFromCodeCoverageAttribute",
-      "deterministicReport": true
+      "format": "opencover",
+      "excludeByFile": "**/*.g.cs",
+      "excludeByAttribute": "ObsoleteAttribute,GeneratedCodeAttribute,ExcludeFromCodeCoverageAttribute"
     }
   }
 }

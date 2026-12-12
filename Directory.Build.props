@@ -43,6 +43,7 @@
 
   <ItemGroup Condition="$(MSBuildProjectName.EndsWith('Tests'))">
     <None Include="$(MSBuildThisFileDirectory)testconfig.json" CopyToOutputDirectory="PreserveNewest" Visible="false" />
+    <AssemblyAttribute Include="Xunit.CaptureConsoleAttribute" Condition="'$(MSBuildProjectName)' != 'AnnotationTests'" />
 
     <Using Include="FluentAssertions" Condition="'$(MSBuildProjectName)' != 'AnnotationTests'" />
     <Using Include="Xunit" Condition="'$(MSBuildProjectName)' != 'AnnotationTests'" />
