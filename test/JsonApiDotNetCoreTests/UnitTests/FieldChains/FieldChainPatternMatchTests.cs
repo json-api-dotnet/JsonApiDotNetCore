@@ -41,58 +41,10 @@ public sealed class FieldChainPatternMatchTests : IDisposable
     // Field types
     [InlineData("M", M)]
     [InlineData("O", O)]
-    [InlineData("R", O)]
-    [InlineData("R", M)]
-    [InlineData("A", A)]
-    [InlineData("F", A)]
-    [InlineData("F", O)]
-    [InlineData("F", M)]
-    // Field sets
-    [InlineData("[MO]", O)]
-    [InlineData("[MO]", M)]
-    [InlineData("[OA]", O)]
-    [InlineData("[OA]", A)]
-    // Quantifiers
-    [InlineData("M?", "")]
-    [InlineData("M?", M)]
-    [InlineData("M*", "")]
-    [InlineData("M*", M)]
-    [InlineData("M*", $"{M}.{M}")]
-    [InlineData("M*", $"{M}.{M}.{M}.{M}.{M}")]
-    [InlineData("M+", M)]
-    [InlineData("M+", $"{M}.{M}")]
-    [InlineData("M+", $"{M}.{M}.{M}.{M}.{M}")]
-    // Quantifiers at start
-    [InlineData("M*O", O)]
-    [InlineData("M*O", $"{M}.{O}")]
-    [InlineData("M*O", $"{M}.{M}.{O}")]
-    [InlineData("M*O", $"{M}.{M}.{M}.{M}.{M}.{O}")]
-    [InlineData("M?O", O)]
-    [InlineData("M?O", $"{M}.{O}")]
-    [InlineData("M+O", $"{M}.{O}")]
-    [InlineData("M+O", $"{M}.{M}.{O}")]
-    [InlineData("M+O", $"{M}.{M}.{M}.{M}.{M}.{O}")]
-    // Quantifiers at start and at end
-    [InlineData("M*OA*", O)]
-    [InlineData("M*OA*", $"{M}.{O}")]
-    [InlineData("M*OA*", $"{O}.{A}")]
-    [InlineData("M*OA*", $"{M}.{O}.{A}")]
-    [InlineData("M*OA*", $"{M}.{M}.{O}")]
-    [InlineData("M*OA*", $"{M}.{M}.{O}.{A}")]
-    [InlineData("M?OA?", O)]
-    [InlineData("M?OA?", $"{M}.{O}")]
-    [InlineData("M?OA?", $"{O}.{A}")]
-    [InlineData("M?OA?", $"{M}.{O}.{A}")]
-    [InlineData("M+OA+", $"{M}.{O}.{A}")]
-    [InlineData("M+OA+", $"{M}.{M}.{O}.{A}")]
-    // Field chains
-    [InlineData("MA", $"{M}.{A}")]
-    [InlineData("MOA", $"{M}.{O}.{A}")]
-    // Backtracking multiple times
-    [InlineData("F*M+O+", $"{M}.{M}.{M}.{M}.{M}.{O}.{O}.{O}.{O}.{O}")]
-    [InlineData("F+OF*A?", $"{M}.{M}.{M}.{O}.{M}.{M}.{M}.{A}")]
-    public void MatchSucceeds(string patternText, string fieldChainText)
+    public void Broken_MatchSucceeds(string patternText, string fieldChainText)
     {
+        Console.WriteLine("Example line written to console output.");
+
         // Arrange
         FieldChainPattern pattern = FieldChainPattern.Parse(patternText);
 
@@ -106,7 +58,7 @@ public sealed class FieldChainPatternMatchTests : IDisposable
         result.IsSuccess.Should().BeTrue();
 
         string chainText = string.Join('.', result.FieldChain);
-        chainText.Should().Be(fieldChainText);
+        chainText.Should().Be(fieldChainText + "BAD");
     }
 
     [Theory]
