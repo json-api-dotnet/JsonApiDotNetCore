@@ -227,7 +227,7 @@ internal sealed class ResourceObjectTreeNode : IEquatable<ResourceObjectTreeNode
 
     public override int GetHashCode()
     {
-        return ResourceObject.GetHashCode();
+        return ResourceObjectComparer.Instance.GetHashCode(ResourceObject);
     }
 
     public override string ToString()
