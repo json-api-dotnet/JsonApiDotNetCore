@@ -83,6 +83,9 @@ public sealed class JsonApiOptions : IJsonApiOptions
     public bool EnableLegacyFilterNotation { get; set; }
 
     /// <inheritdoc />
+    public bool ProjectCompoundAttributeMembers { get; set; } = true;
+
+    /// <inheritdoc />
     public bool ThrowForProblematicEntityMappings { get; set; } = true;
 
     /// <inheritdoc />
