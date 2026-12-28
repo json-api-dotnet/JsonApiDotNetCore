@@ -147,6 +147,15 @@ public interface IJsonApiOptions
     bool EnableLegacyFilterNotation { get; }
 
     /// <summary>
+    /// Determines whether database queries select the individual members of a compound attribute when a sparse fieldset requests only some of them, such as
+    /// ?fields[contacts]=address.city. <c>true</c> by default, which reduces the amount of data fetched, but relies on Entity Framework Core support for
+    /// projecting individual members of complex types, which is buggy or unsupported for some combinations of query shapes, tracking behavior and database
+    /// providers. Set to <c>false</c> to always fetch the entire compound attribute (omitted members are still left out of the response). Plain
+    /// (non-compound) attributes are always selected individually, regardless of this setting.
+    /// </summary>
+    bool ProjectCompoundAttributeMembers { get; }
+
+    /// <summary>
     /// Determines whether an <see cref="InvalidConfigurationException" /> is thrown at startup when problematic Entity Framework Core mappings are detected.
     /// Set to <c>false</c> to logs warnings instead. <c>true</c> by default.
     /// </summary>

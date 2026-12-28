@@ -142,6 +142,7 @@ public class EntityFrameworkCoreRepository<TResource, TId> : IResourceRepository
 
             QueryableHandlerExpression[] queryableHandlers = _constraintProviders
                 .SelectMany(provider => provider.GetConstraints())
+                .OfType<ExpressionInRelationshipChainScope>()
                 .Where(expressionInScope => expressionInScope.Scope == null)
                 .Select(expressionInScope => expressionInScope.Expression)
                 .OfType<QueryableHandlerExpression>()
@@ -182,6 +183,14 @@ public class EntityFrameworkCoreRepository<TResource, TId> : IResourceRepository
 
     protected virtual QueryTrackingBehavior? GetTrackingBehavior()
     {
+        int? majorVersion = typeof(DbContext).Assembly.GetName().Version?.Major;
+
+        if (majorVersion == 11)
+        {
+            // Workaround for various bugs in EF Core.
+            return _request.IsReadOnly ? QueryTrackingBehavior.NoTracking : null;
+        }
+
         // EF Core rejects the way we project sparse fieldsets when owned entities are involved, unless the query is explicitly
         // marked as non-tracked (see https://github.com/dotnet/EntityFramework.Docs/issues/2205#issuecomment-1542914439).
         return _request.IsReadOnly ? QueryTrackingBehavior.NoTrackingWithIdentityResolution : null;
