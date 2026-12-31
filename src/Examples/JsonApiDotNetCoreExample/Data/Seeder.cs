@@ -8,49 +8,26 @@ internal sealed class Seeder
 {
     public static async Task CreateSampleDataAsync(AppDbContext dbContext)
     {
-        const int todoItemCount = 500;
-        const int personCount = 50;
-        const int tagCount = 25;
-
-        RotatingList<Person> people = RotatingList.Create(personCount, index => new Person
+        dbContext.BaseTodoItems.Add(new BaseTodoItem
         {
-            FirstName = $"FirstName{index + 1:D2}",
-            LastName = $"LastName{index + 1:D2}"
+            Priority = 2,
+            DurationInHours = 2
         });
 
-        RotatingList<Tag> tags = RotatingList.Create(tagCount, index => new Tag
+        dbContext.DerivedTodoItems.Add(new DerivedTodoItem
         {
-            Name = $"TagName{index + 1:D2}"
+            Description = "Derived TodoItem",
+            Priority = 3,
+            DurationInHours = 1
         });
 
-        RotatingList<TodoItemPriority> priorities = RotatingList.Create(3, index => (TodoItemPriority)(index + 1));
-
-        RotatingList<TodoItem> todoItems = RotatingList.Create(todoItemCount, index =>
+        dbContext.OtherDerivedTodoItems.Add(new OtherDerivedTodoItem
         {
-            var todoItem = new TodoItem
-            {
-                Description = $"TodoItem{index + 1:D3}",
-                Priority = priorities.GetNext(),
-                DurationInHours = index,
-                CreatedAt = DateTimeOffset.UtcNow,
-                Owner = people.GetNext(),
-                Tags = new HashSet<Tag>
-                {
-                    tags.GetNext(),
-                    tags.GetNext(),
-                    tags.GetNext()
-                }
-            };
-
-            if (index % 3 == 0)
-            {
-                todoItem.Assignee = people.GetNext();
-            }
-
-            return todoItem;
+            OtherDescription = "Other Derived TodoItem",
+            Priority = 1,
+            DurationInHours = 3
         });
 
-        dbContext.TodoItems.AddRange(todoItems.Elements);
         await dbContext.SaveChangesAsync();
     }
 }

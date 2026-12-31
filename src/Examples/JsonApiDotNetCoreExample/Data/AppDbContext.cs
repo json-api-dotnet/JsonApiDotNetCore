@@ -11,20 +11,13 @@ namespace JsonApiDotNetCoreExample.Data;
 public sealed class AppDbContext(DbContextOptions<AppDbContext> options)
     : DbContext(options)
 {
-    public DbSet<TodoItem> TodoItems => Set<TodoItem>();
+    public DbSet<AbstractTodoItem> AbstractTodoItems => Set<AbstractTodoItem>();
+    public DbSet<BaseTodoItem> BaseTodoItems => Set<BaseTodoItem>();
+    public DbSet<DerivedTodoItem> DerivedTodoItems => Set<DerivedTodoItem>();
+    public DbSet<OtherDerivedTodoItem> OtherDerivedTodoItems => Set<OtherDerivedTodoItem>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
-        // When deleting a person, un-assign him/her from existing todo-items.
-        builder.Entity<Person>()
-            .HasMany(person => person.AssignedTodoItems)
-            .WithOne(todoItem => todoItem.Assignee);
-
-        // When deleting a person, the todo-items he/she owns are deleted too.
-        builder.Entity<Person>()
-            .HasMany(person => person.OwnedTodoItems)
-            .WithOne(todoItem => todoItem.Owner);
-
         AdjustDeleteBehaviorForJsonApi(builder);
     }
 

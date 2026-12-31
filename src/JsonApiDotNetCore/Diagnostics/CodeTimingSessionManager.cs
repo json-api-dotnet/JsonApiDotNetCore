@@ -1,5 +1,3 @@
-using System.Reflection;
-
 namespace JsonApiDotNetCore.Diagnostics;
 
 /// <summary>
@@ -28,26 +26,7 @@ public static class CodeTimingSessionManager
 
     private static bool GetDefaultIsEnabled()
     {
-#if DEBUG
-        return !IsRunningInTest() && !IsRunningInBenchmark();
-#else
         return false;
-#endif
-    }
-
-    // ReSharper disable once UnusedMember.Local
-    private static bool IsRunningInTest()
-    {
-        const string testAssemblyName = "xunit.v3.core";
-
-        return AppDomain.CurrentDomain.GetAssemblies().Any(assembly =>
-            assembly.FullName != null && assembly.FullName.StartsWith(testAssemblyName, StringComparison.Ordinal));
-    }
-
-    // ReSharper disable once UnusedMember.Local
-    private static bool IsRunningInBenchmark()
-    {
-        return Assembly.GetEntryAssembly()?.GetName().Name == "Benchmarks";
     }
 
     private static void AssertHasActiveSession()

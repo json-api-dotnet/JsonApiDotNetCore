@@ -2,6 +2,7 @@ using System.Collections;
 using System.Data.Common;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
+using System.Runtime.CompilerServices;
 using JetBrains.Annotations;
 using JsonApiDotNetCore.Configuration;
 using JsonApiDotNetCore.Diagnostics;
@@ -80,6 +81,8 @@ public class EntityFrameworkCoreRepository<TResource, TId> : IResourceRepository
             queryLayer
         });
 
+        Log();
+
         ArgumentNullException.ThrowIfNull(queryLayer);
 
         using (CodeTimingSessionManager.Current.Measure("Repository - Get resource(s)"))
@@ -94,6 +97,11 @@ public class EntityFrameworkCoreRepository<TResource, TId> : IResourceRepository
         }
     }
 
+    private void Log([CallerMemberName] string method = "?")
+    {
+        Console.WriteLine($"--> Repo.{method}");
+    }
+
     /// <inheritdoc />
     public virtual async Task<int> CountAsync(FilterExpression? filter, CancellationToken cancellationToken)
     {
@@ -101,6 +109,8 @@ public class EntityFrameworkCoreRepository<TResource, TId> : IResourceRepository
         {
             filter
         });
+
+        Log();
 
         using (CodeTimingSessionManager.Current.Measure("Repository - Count resources"))
         {
